@@ -29,13 +29,25 @@ A native ARM64 compatibility runtime and launcher for running **Stronghold 3** o
 
 ---
 
+## النسخ المتوافقة | Compatible Game Versions
+
+| نسخة اللعبة (PC) / Game Edition | التوافق / Status | ملاحظات / Notes |
+| :--- | :--- | :--- |
+| **Stronghold 3 Gold (GOG / DRM-Free)** | **متوافقة بالكامل (مُوصى بها)** / Fully Compatible | الخيار الأفضل لخلوّ `Stronghold3.exe` من أي تشفير إضافي |
+| **Stronghold 3 Gold (Steam)** | **متوافقة** / Compatible | محاكاة `steam_api.dll` مدمجة؛ يُشترط ألا يكون `Stronghold3.exe` مشفّراً بحماية SteamStub |
+| **Stronghold 3 القديمة (v1.0 قبل Gold)** | **غير مضمونة** / Not Guaranteed | اختلافات في مكتبات المحرك والملفات عن إصدار Gold النهائي |
+
+---
+
 ## طريقة التثبيت | Installation
 
 1. حمّل أحدث نسخة موقّعة **`Stronghold3-Android-v1.0-signed.apk`** من قسم **Releases**.
 2. *(مهم)* إذا كنت تثبّت التطبيق فوق نسخة تجريبية قديمة، احذف النسخة القديمة أولاً (دون حذف مجلد بيانات اللعبة).
-3. انسخ ملفات لعبتك الأصلية من الحاسوب إلى المسار:
+3. انسخ ملفات نسختك القانونية من **Stronghold 3 Gold (PC)** إلى المسار:
    `/sdcard/Download/gamedata/Stronghold3/`
-4. افتح تطبيق **Stronghold III** وامنحه صلاحية الوصول للتخزين لبدء التشغيل.
+4. تأكّد من وجود ملف التشغيل التنفيذي في المسار الدقيق التالي:
+   `/sdcard/Download/gamedata/Stronghold3/bin/win32_release/Stronghold3.exe`
+5. افتح تطبيق **Stronghold III** وامنحه صلاحية الوصول للتخزين لبدء التشغيل.
 
 ---
 
